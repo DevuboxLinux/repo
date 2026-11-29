@@ -1,7 +1,7 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 25 Nov 2026 11:25:18 +0000
+Date: Sun, 29 Nov 2026 09:18:29 +0000
 Description: This is the Devubox-MX repository
 Label: Devubox-MX Repository
 Origin: Devubox-MX Repository
@@ -9,28 +9,28 @@ Suite: devubox
 Version: 6.0
 MD5Sum:
  83284d6004722a7d296e6e0dec57ea22           204692 Contents-amd64.gz
- 9866fadc5867e85b1c6eff0bfcd9f3b7              227 Release
+ a4b9ce396a3a54e4c665e40fe4641509              227 Release
  83284d6004722a7d296e6e0dec57ea22           204692 main/Contents-amd64.gz
  64386171a2b14539da2050afb2a3bc9d           141494 main/binary-amd64/Packages
  e8f90a0045abb84976544fa7a5fed4a9            54802 main/binary-amd64/Packages.gz
  8cdbb1cd78dc932601f957f95e203f7a              171 main/binary-amd64/Release
 SHA1:
  0c479a82f3163b77b14bf4a7a28f6b4190bb7091           204692 Contents-amd64.gz
- 92ed2d21d447111827c46eda6dc64312ca16bd80              227 Release
+ 24a5e6f3ff900a27140725df67427f8af708a58c              227 Release
  0c479a82f3163b77b14bf4a7a28f6b4190bb7091           204692 main/Contents-amd64.gz
  355bb6cde907a9560fb651948e6ca3ed05d0d242           141494 main/binary-amd64/Packages
  300369ccd598e09193b7a36a620f1ffd2bc99b52            54802 main/binary-amd64/Packages.gz
  db00c5a2f75f92025f2e0db19b223519a05d5443              171 main/binary-amd64/Release
 SHA256:
  df365a2bafd47533a45697688e1de6d2079829115436fb578ddb0eb273c16ff1           204692 Contents-amd64.gz
- 0cbf873f14a5ed987e882a319c6e22185f9ca6f51d5331f6643d4deb624e9247              227 Release
+ 95c1d160a411ea1483480307fe9a864c61d5f040dbcdfd08cb2f07f44575daea              227 Release
  df365a2bafd47533a45697688e1de6d2079829115436fb578ddb0eb273c16ff1           204692 main/Contents-amd64.gz
  5b500e9f8159c75123e31bac039d46a65cb781b2d97571e24e03c25406138d34           141494 main/binary-amd64/Packages
  cef36e75cb846c241c6f446f35319ceb0973eceda67057af38b84ac1af4e24ae            54802 main/binary-amd64/Packages.gz
  ce4b45943ff85ac4f01de35259204803bb5d2ef846f0551314e4277061a0f701              171 main/binary-amd64/Release
 SHA512:
  bc56fb4829e1c5da068b3d307556505fa32768429c577ae35fa3756e6dae80d771da9f5eec57024d404d6c8031cd9a3f77bb376333957da58534443e7a1370cd           204692 Contents-amd64.gz
- 9b3c4b12b5bdc7fc7548258279117832359cef9b8325ae70202ebf0d649ad8386d20bbbe45187f44c59b7a3170d1c61764408588dbc9d7262cf2d2d364ead907              227 Release
+ 7470c5b35dc170f17a0ac02904656399d34c25884cd97c1945dba1ae06368bba86c9dd693431bc8f1ce63acc529dca44ba5e7400b2ca72883440cec8c311a701              227 Release
  bc56fb4829e1c5da068b3d307556505fa32768429c577ae35fa3756e6dae80d771da9f5eec57024d404d6c8031cd9a3f77bb376333957da58534443e7a1370cd           204692 main/Contents-amd64.gz
  fe432268d06f8e3565a78858270336b66cfac32e2914b1020e9f14ab23421795717c54bb21c0b90ec7e07b5e7088127f4a9986fe991aed7ae670fb733645cfd8           141494 main/binary-amd64/Packages
  c16a89bd5aef025336312e61525da09f7f2b3c22cf86ad8f73b10207cdf95df765b1d481220af3f00fd425e0f0f30b4e2263996af959dd7175a93eaf6413692c            54802 main/binary-amd64/Packages.gz
