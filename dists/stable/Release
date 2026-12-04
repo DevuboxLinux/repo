@@ -1,37 +1,37 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sun, 29 Nov 2026 09:18:29 +0000
+Date: Fri, 04 Dec 2026 10:57:39 +0000
 Description: This is the Devubox-MX repository
 Label: Devubox-MX Repository
 Origin: Devubox-MX Repository
 Suite: devubox
 Version: 6.0
 MD5Sum:
- 83284d6004722a7d296e6e0dec57ea22           204692 Contents-amd64.gz
- a4b9ce396a3a54e4c665e40fe4641509              227 Release
- 83284d6004722a7d296e6e0dec57ea22           204692 main/Contents-amd64.gz
- 64386171a2b14539da2050afb2a3bc9d           141494 main/binary-amd64/Packages
- e8f90a0045abb84976544fa7a5fed4a9            54802 main/binary-amd64/Packages.gz
+ e56a6a471e2fca3069c44ef6db1a9b6d           200646 Contents-amd64.gz
+ 85dfabe71db344b895477de47338f14e              227 Release
+ e56a6a471e2fca3069c44ef6db1a9b6d           200646 main/Contents-amd64.gz
+ ea399e59d9f101f12211a5cc20d5b1d6           131566 main/binary-amd64/Packages
+ fb32381f35da4a2248f6b3749f8b83f1            48704 main/binary-amd64/Packages.gz
  8cdbb1cd78dc932601f957f95e203f7a              171 main/binary-amd64/Release
 SHA1:
- 0c479a82f3163b77b14bf4a7a28f6b4190bb7091           204692 Contents-amd64.gz
- 24a5e6f3ff900a27140725df67427f8af708a58c              227 Release
- 0c479a82f3163b77b14bf4a7a28f6b4190bb7091           204692 main/Contents-amd64.gz
- 355bb6cde907a9560fb651948e6ca3ed05d0d242           141494 main/binary-amd64/Packages
- 300369ccd598e09193b7a36a620f1ffd2bc99b52            54802 main/binary-amd64/Packages.gz
+ d9fea736475e633bef5ceb99634951de07baba52           200646 Contents-amd64.gz
+ 7fb4025c7d59bbe4f5adf8237bcf698872f57d74              227 Release
+ d9fea736475e633bef5ceb99634951de07baba52           200646 main/Contents-amd64.gz
+ a4b2b6cd7ef555e910b111b94a091d589f018937           131566 main/binary-amd64/Packages
+ 69e3c46f7e1f26ee454800f72156f4ba7a58a350            48704 main/binary-amd64/Packages.gz
  db00c5a2f75f92025f2e0db19b223519a05d5443              171 main/binary-amd64/Release
 SHA256:
- df365a2bafd47533a45697688e1de6d2079829115436fb578ddb0eb273c16ff1           204692 Contents-amd64.gz
- 95c1d160a411ea1483480307fe9a864c61d5f040dbcdfd08cb2f07f44575daea              227 Release
- df365a2bafd47533a45697688e1de6d2079829115436fb578ddb0eb273c16ff1           204692 main/Contents-amd64.gz
- 5b500e9f8159c75123e31bac039d46a65cb781b2d97571e24e03c25406138d34           141494 main/binary-amd64/Packages
- cef36e75cb846c241c6f446f35319ceb0973eceda67057af38b84ac1af4e24ae            54802 main/binary-amd64/Packages.gz
+ 78fad70d1cc142314dd1bd4d8660cb7d632775dd1259f4609e895c1afb6a9c93           200646 Contents-amd64.gz
+ a906ff2e95f7906b5f29bcdb19204bbb6f9f16add83b0d2e4ebd7f73aa1256cc              227 Release
+ 78fad70d1cc142314dd1bd4d8660cb7d632775dd1259f4609e895c1afb6a9c93           200646 main/Contents-amd64.gz
+ 88cc5ae7112239d34cdb79e6baef899582c01697776e83cba39cc17ca49a632d           131566 main/binary-amd64/Packages
+ 232e5646bc4cc0ed0ce8a90ee23b8ad23244d7dbae05bb7266b7fe88177b62d0            48704 main/binary-amd64/Packages.gz
  ce4b45943ff85ac4f01de35259204803bb5d2ef846f0551314e4277061a0f701              171 main/binary-amd64/Release
 SHA512:
- bc56fb4829e1c5da068b3d307556505fa32768429c577ae35fa3756e6dae80d771da9f5eec57024d404d6c8031cd9a3f77bb376333957da58534443e7a1370cd           204692 Contents-amd64.gz
- 7470c5b35dc170f17a0ac02904656399d34c25884cd97c1945dba1ae06368bba86c9dd693431bc8f1ce63acc529dca44ba5e7400b2ca72883440cec8c311a701              227 Release
- bc56fb4829e1c5da068b3d307556505fa32768429c577ae35fa3756e6dae80d771da9f5eec57024d404d6c8031cd9a3f77bb376333957da58534443e7a1370cd           204692 main/Contents-amd64.gz
- fe432268d06f8e3565a78858270336b66cfac32e2914b1020e9f14ab23421795717c54bb21c0b90ec7e07b5e7088127f4a9986fe991aed7ae670fb733645cfd8           141494 main/binary-amd64/Packages
- c16a89bd5aef025336312e61525da09f7f2b3c22cf86ad8f73b10207cdf95df765b1d481220af3f00fd425e0f0f30b4e2263996af959dd7175a93eaf6413692c            54802 main/binary-amd64/Packages.gz
+ cbfb1a33f523d0222c026069ba2e9a89acd0bbc83608fbf715b4ea5ce453d634c9ec81e816f11c46d336cd4d0bbbe356f12062196c2498c69f351328376de865           200646 Contents-amd64.gz
+ 8d8a7d907c3c2847162d59cfe0ebccd5bef9215e629fd0e43b22a6616511d94f2b4422274443d41e3727e3208f3d81534d28cff5d5d56e9619b2a900d44a2d41              227 Release
+ cbfb1a33f523d0222c026069ba2e9a89acd0bbc83608fbf715b4ea5ce453d634c9ec81e816f11c46d336cd4d0bbbe356f12062196c2498c69f351328376de865           200646 main/Contents-amd64.gz
+ 9a1e4d998260e5cd8a732adb576e9386d0c7390e901007f5710a8b3ccf2af3616d8f2438509ecd6ebd44dae434ed6830b68c068a2c280e99d1fee1ed54270b26           131566 main/binary-amd64/Packages
+ d55f0492b5829ad3e702a54506a74aa762301ad34f3d1e8ee0ba418d2f9dc5f28311418c0be54276a098f614c7ac16d363233f9b696fdb2ac880d9ec8bd3437d            48704 main/binary-amd64/Packages.gz
  ed6ca44ecb918550ec3b119da2228f27b93de5d1c498c74b9f82750f69f67f133d337011d43503836c05e798f32a949fa9c8efa699040329dd2e78b3d9e90e7b              171 main/binary-amd64/Release
